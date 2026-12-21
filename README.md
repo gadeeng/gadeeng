@@ -49,14 +49,14 @@ Interested in applying mathematical methods, data science, and software engineer
 ### Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=gadeeng&bg_color=00000000&color=888888&line=E60012&point=E60012&area=true&area_color=E60012&hide_border=true&custom_title=Contribution%20Activity" width="100%" alt="Contribution Activity" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=gadeeng&theme=transparent" width="100%" alt="Contribution Activity" />
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gadeeng/gadeeng/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gadeeng/gadeeng/output/github-contribution-grid-snake.svg" />
-    <img src="https://raw.githubusercontent.com/gadeeng/gadeeng/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub Contribution Snake" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gadeeng/gadeeng/output/github-contribution-grid-snake-dark.svg?v=1" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gadeeng/gadeeng/output/github-contribution-grid-snake.svg?v=1" />
+    <img src="https://raw.githubusercontent.com/gadeeng/gadeeng/output/github-contribution-grid-snake-dark.svg?v=1" width="100%" alt="GitHub Contribution Snake" />
   </picture>
 </p>
 
