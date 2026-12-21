@@ -17,13 +17,12 @@
 
 ### About
 
-I'm **Gading**, a **Mathematics graduate** from **Universitas Airlangga** currently in the **Officer Development Program at PT Bank Syariah Nasional**.
-
+I'm **Gading**, a **Mathematics graduate**.
 Interested in applying mathematical methods, data science, and software engineering to solve real-world problems.
 
 ### Focus Areas
 
-`Mathematical Modeling` · `Machine Learning` · `Data Analytics` · `Optimization` · `Full-Stack Development`
+`Mathematical Modeling` · `Machine Learning` · `Data Analytics` · `Full-Stack Development`
 
 ---
 
