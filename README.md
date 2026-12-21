@@ -80,7 +80,11 @@ Interested in applying mathematical methods, data science, and software engineer
   <a href="https://www.instagram.com/gadiingkusuma/" target="_blank">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
   </a>
+  <a href="mailto:gadingkusuma.works@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
 </p>
+
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=E60012&section=footer&reversal=false" width="100%" alt="Footer decoration" />
