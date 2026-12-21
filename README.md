@@ -34,7 +34,7 @@ Interested in applying mathematical methods, data science, and software engineer
 | **[ALIEF Virtual Assistant](https://github.com/gadeeng/cilem-chatbot)** | `Next.js` `Gemini API` | AI-powered Sharia gold installment assistant & financing simulator. |
 | **[Survey Portal](https://github.com/gadeeng/survey-portal)** | `Next.js` `TypeScript` | End-to-end CSI survey management and service quality analytics platform. |
 | **[Commodity Forecasting](https://github.com/gadeeng/commodity-forecasting)** | `Python` `Streamlit` | Machine learning pipeline forecasting staple food prices across 34 provinces. |
-| **[VRP with Genetic Algorithm](https://github.com/gadeeng/vrp-with-GA)** | `Python` `Optimization` | Vehicle routing and parameter optimization using genetic algorithms. |
+| **[TAGIH — CWO Operational System](https://github.com/gadeeng/cwo-project)** | `Next.js` `Supabase` | Collection & Workout web dashboard + WhatsApp bot for Bank Syariah Nasional. |
 
 ---
 
