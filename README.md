@@ -16,7 +16,7 @@
 <!-- Portfolio Hero Banner -->
 <p align="center">
   <a href="https://gadingkusuma.vercel.app/" target="_blank">
-    <img src="./image.png" alt="Gading Wisnu Kusuma — Portfolio Banner" width="100%" />
+    <img src="./assets/image.png" alt="Gading Wisnu Kusuma — Portfolio Banner" width="100%" />
   </a>
 </p>
 
