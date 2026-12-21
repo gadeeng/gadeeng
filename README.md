@@ -13,6 +13,13 @@
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=14&duration=3500&pause=1500&color=E60012&vCenter=true&width=480&lines=%E6%95%B0%E7%90%86%E7%A7%91%E5%AD%A6%E3%83%BB%E3%83%87%E3%83%BC%E3%82%BF%E3%82%B5%E3%82%A4%E3%82%A8%E3%83%B3%E3%82%B9;Mathematical+Modeling+%26+Optimization;Machine+Learning+%26+Data+Analytics;Full-Stack+Software+Engineering" alt="Typing SVG" />
 </p>
 
+<!-- Portfolio Hero Banner -->
+<p align="center">
+  <a href="https://gadingkusuma.vercel.app/" target="_blank">
+    <img src="./image.png" alt="Gading Wisnu Kusuma — Portfolio Banner" width="100%" />
+  </a>
+</p>
+
 ---
 
 ### About
