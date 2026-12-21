@@ -1,12 +1,18 @@
-<!-- Header Banner (Senada dengan gadingkusuma.vercel.app) -->
+<!-- Personal Brand Logo (Auto Light/Dark Mode) -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,65:1a1b27,100:e60012&height=210&section=header&text=Gading%20Wisnu%20Kusuma&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Mathematical%20Modeling%20%E2%80%A2%20Machine%20Learning%20%E2%80%A2%20Full-Stack%20Web&descAlignY=58" width="100%" />
+  <a href="https://gadingkusuma.vercel.app/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/gading-horizontal-white.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/gading-horizontal-color.svg" />
+      <img alt="Gading Kusuma" src="./assets/gading-horizontal-color.svg" width="420" />
+    </picture>
+  </a>
 </p>
 
 <!-- Typing Animation -->
 <p align="center">
   <a href="https://gadingkusuma.vercel.app/">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1200&color=E60012&center=true&vCenter=true&width=600&lines=%E6%95%B0%E7%90%86%E7%A7%91%E5%AD%A6%E3%83%BB%E3%83%87%E3%83%BC%E3%82%BF%E3%82%B5%E3%82%A4%E3%82%A8%E3%83%B3%E3%82%B9;B.Sc.+in+Mathematics+%40+Universitas+Airlangga;ODP+%40+PT+Bank+Syariah+Nasional;Turning+math%2C+data+%26+code+into+real-world+solutions" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1200&color=E60012&center=true&vCenter=true&width=600&lines=%E6%95%B0%E7%90%86%E7%A7%91%E5%AD%A6%E3%83%BB%E3%83%87%E3%83%BC%E3%82%BF%E3%82%B5%E3%82%A4%E3%82%A8%E3%83%B3%E3%82%B9;B.Sc.+in+Mathematics+%40+Universitas+Airlangga;ODP+%40+PT+Bank+Syariah+Nasional;Mathematical+Modeling+%E2%80%A2+ML+%E2%80%A2+Full-Stack+Web" alt="Typing SVG" />
   </a>
 </p>
 
@@ -69,7 +75,7 @@ I'm **Gading**, a **Mathematics graduate (S.Si)** from **Universitas Airlangga**
 
 <p align="center">
   <a href="https://gadingkusuma.vercel.app/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=vercel&logoColor=e60012" />
+    <img src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=vercel&logoColor=E60012" />
   </a>
   <a href="https://www.linkedin.com/in/gadingkusuma/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
