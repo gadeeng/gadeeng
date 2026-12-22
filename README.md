@@ -1,14 +1,3 @@
-<!-- Personal Brand Header -->
-<p align="center">
-  <a href="https://gadingkusuma.vercel.app/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/gading-horizontal-white.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/gading-horizontal-color.svg" />
-      <img alt="Gading Kusuma" src="./assets/gading-horizontal-color.svg" width="290" />
-    </picture>
-  </a>
-</p>
-
 <!-- Portfolio Hero Banner -->
 <p align="center">
   <a href="https://gadingkusuma.vercel.app/" target="_blank">
@@ -67,6 +56,17 @@ Interested in applying mathematical methods, data science, and software engineer
 </p>
 
 ---
+
+<!-- Personal Brand Header -->
+<p align="center">
+  <a href="https://gadingkusuma.vercel.app/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/gading-horizontal-white.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/gading-horizontal-color.svg" />
+      <img alt="Gading Kusuma" src="./assets/gading-horizontal-color.svg" width="290" />
+    </picture>
+  </a>
+</p>
 
 ### Connect
 
